@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xia Qi | Business Analytics & AI Portfolio</title>
+    <style>
+        body { font-family: 'Arial', sans-serif; background: #f4f4f9; text-align: center; padding: 50px; }
+        .container { max-width: 800px; margin: auto; background: white; padding: 30px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        h1 { color: #333; }
+        .game-placeholder { width: 100%; height: 300px; background: #333; color: #fff; display: flex; align-items: center; justify-content: center; border-radius: 10px; margin: 20px 0; }
+        button { background: #007bff; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>你好，我是 Xia Qi 👋</h1>
+        <p>悉尼大学商业分析硕士 | AI 产品实习生 (Meituan / KPMG / Dewu)</p>
+        
+        <div class="game-placeholder">
+            <p>🎮 个人简历游戏正在加载中... (即将上线)</p>
+        </div>
+
+        <button onclick="alert('Agent 正在接入中...')">和我的 AI Agent 聊聊</button>
+    </div>
+</body>
+</html>
